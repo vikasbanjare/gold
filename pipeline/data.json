@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T11:02:49.371Z",
+ "generated_at": "2026-11-29T20:52:41.543Z",
  "sources": {
   "spot": "api.gold-api.com",
   "fx": "open.er-api.com",
@@ -24,19 +24,19 @@
   "gold": {
    "key": "gold",
    "unit_grams": 10,
-   "intl_inr": 109071,
-   "landed_inr_est": 119083,
+   "intl_inr": 109623,
+   "landed_inr_est": 119687,
    "intl_inr_month_ago": 123980,
-   "spot_usd_ozt": 3650,
-   "spot_at": "2026-11-29T11:02:28Z",
+   "spot_usd_ozt": 3668.5,
+   "spot_at": "2026-11-29T20:52:28Z",
    "stats": {
-    "sma50": 123635,
-    "sma200": 134184,
-    "rsi14": 35.1,
+    "sma50": 123646,
+    "sma200": 134187,
+    "rsi14": 36.3,
     "high52w": 156079,
     "low52w": 106404,
-    "fx_change_20d": -0.0202,
-    "off_high_pct": -30.1
+    "fx_change_20d": -0.0203,
+    "off_high_pct": -29.8
    },
    "components": {
     "valuation": 95,
@@ -573,19 +573,19 @@
   "silver": {
    "key": "silver",
    "unit_grams": 1000,
-   "intl_inr": 129181,
-   "landed_inr_est": 141040,
+   "intl_inr": 130592,
+   "landed_inr_est": 142580,
    "intl_inr_month_ago": 163580,
-   "spot_usd_ozt": 43.23,
-   "spot_at": "2026-11-29T11:02:27Z",
+   "spot_usd_ozt": 43.702,
+   "spot_at": "2026-11-29T20:52:28Z",
    "stats": {
-    "sma50": 166821,
-    "sma200": 202720,
-    "rsi14": 34.9,
+    "sma50": 166849,
+    "sma200": 202727,
+    "rsi14": 36.2,
     "high52w": 332874,
     "low52w": 121762,
-    "fx_change_20d": -0.0202,
-    "off_high_pct": -61.2
+    "fx_change_20d": -0.0203,
+    "off_high_pct": -60.8
    },
    "components": {
     "valuation": 95,
