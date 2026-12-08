@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:33:44.134Z",
+ "generated_at": "2026-12-08T13:42:21.511Z",
  "sources": {
   "spot": "api.gold-api.com",
   "fx": "open.er-api.com",
@@ -24,28 +24,28 @@
   "gold": {
    "key": "gold",
    "unit_grams": 10,
-   "intl_inr": 112828,
-   "landed_inr_est": 123186,
+   "intl_inr": 112384,
+   "landed_inr_est": 122701,
    "intl_inr_month_ago": 123752,
-   "spot_usd_ozt": 3780.939941,
-   "spot_at": "2026-12-08T02:33:24Z",
+   "spot_usd_ozt": 3766.070068,
+   "spot_at": "2026-12-08T13:41:55Z",
    "stats": {
-    "sma50": 120491,
-    "sma200": 132930,
-    "rsi14": 46,
+    "sma50": 120482,
+    "sma200": 132928,
+    "rsi14": 45.2,
     "high52w": 156079,
     "low52w": 106404,
-    "fx_change_20d": -0.0131,
-    "off_high_pct": -27.7
+    "fx_change_20d": -0.0151,
+    "off_high_pct": -28
    },
    "components": {
-    "valuation": 88,
+    "valuation": 89,
     "drawdown": 95,
     "trend": 40,
     "rsi": 50,
     "fx": 40
    },
-   "score": 71,
+   "score": 72,
    "band": 2,
    "history": [
     {
@@ -566,35 +566,35 @@
     },
     {
      "d": "2026-12-08",
-     "v": 113454
+     "v": 112556
     }
    ]
   },
   "silver": {
    "key": "silver",
    "unit_grams": 1000,
-   "intl_inr": 137115,
-   "landed_inr_est": 149702,
+   "intl_inr": 134792,
+   "landed_inr_est": 147165,
    "intl_inr_month_ago": 157322,
-   "spot_usd_ozt": 45.948002,
-   "spot_at": "2026-12-08T02:33:23Z",
+   "spot_usd_ozt": 45.169498,
+   "spot_at": "2026-12-08T13:41:54Z",
    "stats": {
-    "sma50": 157561,
-    "sma200": 199332,
-    "rsi14": 45.5,
+    "sma50": 157515,
+    "sma200": 199320,
+    "rsi14": 43,
     "high52w": 332874,
     "low52w": 121762,
-    "fx_change_20d": -0.0131,
-    "off_high_pct": -58.8
+    "fx_change_20d": -0.0151,
+    "off_high_pct": -59.5
    },
    "components": {
     "valuation": 95,
     "drawdown": 95,
     "trend": 40,
-    "rsi": 50,
+    "rsi": 65,
     "fx": 40
    },
-   "score": 74,
+   "score": 76,
    "band": 2,
    "history": [
     {
@@ -1115,7 +1115,7 @@
     },
     {
      "d": "2026-12-08",
-     "v": 136970
+     "v": 134354
     }
    ]
   }
