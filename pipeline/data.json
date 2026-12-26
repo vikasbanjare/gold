@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:07:35.467Z",
+ "generated_at": "2026-12-26T17:49:57.561Z",
  "sources": {
   "spot": "api.gold-api.com",
   "fx": "open.er-api.com",
@@ -28,7 +28,7 @@
    "landed_inr_est": 118661,
    "intl_inr_month_ago": 106404,
    "spot_usd_ozt": 3636.98999,
-   "spot_at": "2026-12-26T09:07:13Z",
+   "spot_at": "2026-12-26T17:49:44Z",
    "stats": {
     "sma50": 115857,
     "sma200": 130366,
@@ -577,7 +577,7 @@
    "landed_inr_est": 139060,
    "intl_inr_month_ago": 121762,
    "spot_usd_ozt": 42.622002,
-   "spot_at": "2026-12-26T09:07:13Z",
+   "spot_at": "2026-12-26T17:49:43Z",
    "stats": {
     "sma50": 143521,
     "sma200": 191693,
