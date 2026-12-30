@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:27:41.745Z",
+ "generated_at": "2026-12-30T09:55:46.033Z",
  "sources": {
   "spot": "api.gold-api.com",
   "fx": "open.er-api.com",
@@ -19,27 +19,27 @@
   "rsi": 0.1,
   "fx": 0.1
  },
- "usd_inr": 93.53,
+ "usd_inr": 93.63,
  "assets": {
   "gold": {
    "key": "gold",
    "unit_grams": 10,
-   "intl_inr": 106563,
-   "landed_inr_est": 116346,
-   "intl_inr_month_ago": 108181,
-   "spot_usd_ozt": 3543.939941,
-   "spot_at": "2026-12-29T20:27:24Z",
+   "intl_inr": 106812,
+   "landed_inr_est": 116618,
+   "intl_inr_month_ago": 109594,
+   "spot_usd_ozt": 3548.219971,
+   "spot_at": "2026-12-30T09:55:25Z",
    "stats": {
-    "sma50": 115066,
-    "sma200": 129926,
-    "rsi14": 38.6,
+    "sma50": 114673,
+    "sma200": 129718,
+    "rsi14": 39,
     "high52w": 156079,
     "low52w": 106404,
-    "fx_change_20d": 0.0062,
-    "off_high_pct": -31.7
+    "fx_change_20d": 0.0155,
+    "off_high_pct": -31.6
    },
    "components": {
-    "valuation": 95,
+    "valuation": 94,
     "drawdown": 95,
     "trend": 40,
     "rsi": 65,
@@ -48,10 +48,6 @@
    "score": 77,
    "band": 2,
    "history": [
-    {
-     "d": "2026-06-25",
-     "v": 122846
-    },
     {
      "d": "2026-06-26",
      "v": 124324
@@ -566,26 +562,30 @@
     },
     {
      "d": "2026-12-29",
-     "v": 106949
+     "v": 107143
+    },
+    {
+     "d": "2026-12-30",
+     "v": 107285
     }
    ]
   },
   "silver": {
    "key": "silver",
    "unit_grams": 1000,
-   "intl_inr": 123673,
-   "landed_inr_est": 135026,
-   "intl_inr_month_ago": 128307,
-   "spot_usd_ozt": 41.129501,
-   "spot_at": "2026-12-29T20:27:23Z",
+   "intl_inr": 123636,
+   "landed_inr_est": 134986,
+   "intl_inr_month_ago": 128309,
+   "spot_usd_ozt": 41.070999,
+   "spot_at": "2026-12-30T09:55:24Z",
    "stats": {
-    "sma50": 141541,
-    "sma200": 190471,
+    "sma50": 140534,
+    "sma200": 189895,
     "rsi14": 40.5,
     "high52w": 332874,
     "low52w": 121762,
-    "fx_change_20d": 0.0062,
-    "off_high_pct": -62.8
+    "fx_change_20d": 0.0155,
+    "off_high_pct": -62.9
    },
    "components": {
     "valuation": 95,
@@ -597,10 +597,6 @@
    "score": 78,
    "band": 2,
    "history": [
-    {
-     "d": "2026-06-25",
-     "v": 177089
-    },
     {
      "d": "2026-06-26",
      "v": 179726
@@ -1115,7 +1111,11 @@
     },
     {
      "d": "2026-12-29",
-     "v": 124331
+     "v": 123650
+    },
+    {
+     "d": "2026-12-30",
+     "v": 124462
     }
    ]
   }
